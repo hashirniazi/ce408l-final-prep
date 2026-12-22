@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CE408L Cloud Computing Lab — Final Exam Prep</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="file-warning" class="file-warning hidden">
+    <strong>Opened via <code>file://</code>:</strong> Browsers block ES modules over <code>file://</code>.
+    Run <code>./start.sh</code> (macOS/Linux/WSL) or <code>.\start.ps1</code> (Windows PowerShell), then open
+    <a href="http://localhost:8080">http://localhost:8080</a>.
+  </div>
+
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Study Modules">
+      <div class="brand">
+        <div class="brand-badge">CE408L</div>
+        <div>
+          <div class="brand-title">Cloud Lab Final</div>
+          <div class="brand-sub">25% Pre-Mid · 75% Post-Mid</div>
+        </div>
+      </div>
+
+      <div class="sidebar-progress">
+        <div class="progress-row">
+          <span>Overall Mastery</span>
+          <strong id="overall-score-label">0 / 0 MCQs</strong>
+        </div>
+        <div class="progress-track">
+          <div id="overall-progress-bar" class="progress-fill" style="width: 0%"></div>
+        </div>
+        <div class="sidebar-controls">
+          <label class="toggle-chip" title="Highlight only concepts explicitly noted in the revision session">
+            <input type="checkbox" id="exam-signal-only" />
+            <span>Exam Signal Only</span>
+          </label>
+          <button id="reset-progress-btn" class="ghost-btn" type="button" title="Reset saved quiz scores">Reset</button>
+        </div>
+      </div>
+
+      <nav id="tab-nav" class="tab-nav"></nav>
+
+      <div class="sidebar-footer">
+        <div>2h Final · 20 MCQs · Sec B · Sec C</div>
+        <div class="muted">Zero-dependency static study app</div>
+      </div>
+    </aside>
+
+    <main class="main-pane">
+      <header class="topbar">
+        <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-label="Toggle Menu">☰</button>
+        <div class="topbar-meta">
+          <span id="topbar-weight" class="pill pill-amber">Overview</span>
+          <h1 id="topbar-title">Exam Blueprint &amp; Command Center</h1>
+        </div>
+        <div class="topbar-actions">
+          <div id="mock-timer-pill" class="timer-pill hidden">
+            <span id="mock-timer-display">120:00</span>
+            <button id="mock-timer-toggle" class="tiny-btn" type="button">Start</button>
+            <button id="mock-timer-reset" class="tiny-btn" type="button">↺</button>
+          </div>
+          <span id="tab-quiz-badge" class="pill pill-cyan">0 / 0</span>
+        </div>
+      </header>
+
+      <div id="content" class="content-area"></div>
+
+      <footer class="content-footer">
+        <button id="prev-tab-btn" class="nav-btn" type="button">← Previous</button>
+        <span id="footer-step-label" class="muted">Tab 1 of 10</span>
+        <button id="next-tab-btn" class="nav-btn nav-btn-primary" type="button">Next →</button>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    if (window.location.protocol === "file:") {
+      document.getElementById("file-warning").classList.remove("hidden");
+    }
+  </script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
