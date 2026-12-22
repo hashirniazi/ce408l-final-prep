@@ -1,5 +1,7 @@
 # CE408L Cloud Computing Lab — Final Exam Prep
 
+> **Live Website (GitHub Pages):** **[https://hashirniazi.github.io/ce408l-final-prep/](https://hashirniazi.github.io/ce408l-final-prep/)**
+
 An interactive, dark-mode, zero-dependency study site covering **Labs 1–10** of **CE408L Cloud Computing Lab**, built straight from the official lab manuals and final revision notes.
 
 > **Exam split:** ~25% Pre-Mid (Labs 1–5) · ~75% Post-Mid (Labs 6–10)  
